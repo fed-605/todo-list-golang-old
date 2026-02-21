@@ -7,7 +7,7 @@ Todo-list на Go + Postgres.
 - Postgres
 - `migrate`
 
-## Быстрый старт
+## Cтарт
 1. Создайте `.env` на основе `.env.example`.
 
 2. ```bash
